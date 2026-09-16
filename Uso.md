@@ -1,5 +1,3 @@
-# Uso
-
 Esta página muestra cómo se trabaja con `vtex-io-mcp` en el día a día: el flujo típico, qué pedir en lenguaje natural, qué herramienta se activa en cada caso y qué conviene revisar en la respuesta.
 
 ## Cómo elige el asistente la herramienta

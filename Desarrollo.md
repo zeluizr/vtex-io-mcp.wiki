@@ -1,5 +1,3 @@
-# Desarrollo
-
 Esta página explica cómo preparar el entorno para trabajar en el código de `vtex-io-mcp`: clonar, instalar, compilar, probar el servidor con el MCP Inspector o por stdio, qué convenciones sigue el código y qué comprueba el CI. Si solo quieres usar el servidor, ve a [Instalación](Instalacion).
 
 ## Requisitos

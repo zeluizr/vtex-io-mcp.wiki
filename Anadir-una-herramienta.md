@@ -1,5 +1,3 @@
-# Añadir una herramienta
-
 Esta página es una guía paso a paso para añadir una herramienta MCP nueva al servidor. Sigue el mismo patrón que las 9 herramientas actuales de `src/tools/` y lo recorre con un ejemplo completo, `lookup-builder`, que se compiló y se probó por stdio en una copia del repositorio antes de escribir esta guía.
 
 ## El patrón en una frase

@@ -1,5 +1,3 @@
-# Herramientas Store Framework
-
 Esta página es la referencia de las dos herramientas de Store Framework: `lookup-block-props`, que consulta el catálogo de blocks, y `add-block`, que genera fragmentos JSONC para `blocks.jsonc`. Se explica cómo encuentran un block, qué validan y qué no, qué blocks hay disponibles y cómo son sus salidas reales.
 
 Para el comportamiento común de todas las herramientas ve a [Herramientas](Herramientas).

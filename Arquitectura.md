@@ -1,5 +1,3 @@
-# Arquitectura
-
 Esta página explica cómo está construido `vtex-io-mcp` por dentro: desde el arranque del proceso hasta la lectura de un archivo de `data/`, pasando por el registro de herramientas y resources y el empaquetado npm. Está pensada para quien va a modificar el código o quiere entender por qué el servidor responde como responde.
 
 ## Vista general

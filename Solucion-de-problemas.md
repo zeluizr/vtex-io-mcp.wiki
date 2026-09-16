@@ -1,5 +1,3 @@
-# Solución de problemas
-
 Esta página reúne los problemas más comunes al instalar y usar `vtex-io-mcp`, qué los causa y cómo diagnosticarlos, con el MCP Inspector o hablando con el servidor directamente por `stdio`.
 
 ## Antes de empezar: aislar el problema

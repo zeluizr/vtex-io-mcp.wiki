@@ -1,5 +1,3 @@
-# Home
-
 Portada de la wiki de `vtex-io-mcp`: qué es el proyecto, qué puede hacer hoy, cómo instalarlo en un minuto y dónde encontrar el resto de la documentación.
 
 ## Qué es vtex-io-mcp

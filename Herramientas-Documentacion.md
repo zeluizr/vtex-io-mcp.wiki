@@ -1,5 +1,3 @@
-# Herramientas Documentación
-
 Esta página es la referencia de las cuatro herramientas que consultan la documentación embarcada en el paquete: `search-concepts`, `explain-concept`, `search-courses` y `lookup-vtex-api`. Explica los parámetros, cómo busca y ordena cada una, cómo son sus salidas reales y qué resultados inesperados conviene conocer.
 
 Ninguna hace llamadas de red. Todas leen archivos Markdown de `data/concepts/` y `data/courses/` desde el disco y los guardan en memoria después de la primera lectura. Para el origen y el formato de esos archivos ve a [Base de conocimiento](Base-de-conocimiento). Para el comportamiento común de todas las herramientas ve a [Herramientas](Herramientas).

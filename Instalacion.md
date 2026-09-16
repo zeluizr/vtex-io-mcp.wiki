@@ -1,5 +1,3 @@
-# Instalación
-
 Esta página explica qué necesitas para usar `vtex-io-mcp` y cómo configurarlo en cada cliente MCP. También cubre la instalación global y cómo apuntar un cliente a una build local.
 
 ## Requisitos

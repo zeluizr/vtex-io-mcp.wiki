@@ -1,5 +1,3 @@
-# Herramientas Apps y Backend
-
 Esta página es la referencia de las tres herramientas que generan código: `scaffold-vtex-app`, `scaffold-node-service` y `scaffold-graphql`. Para cada una se detallan los parámetros, los valores por defecto reales, los archivos que produce, un ejemplo de llamada con extractos de la salida real del servidor y las limitaciones conocidas.
 
 Ninguna de las tres escribe en disco. Devuelven un texto Markdown con un bloque de código por archivo y unos pasos siguientes. Crear los archivos le toca al cliente MCP (por ejemplo, Claude Code con sus herramientas de edición) o a ti. Las plantillas están escritas directamente en el código TypeScript de cada herramienta: no se leen de `data/`.

@@ -1,5 +1,3 @@
-# Hoja de ruta
-
 Esta página compara lo que planea el [`CLAUDE.md`](https://github.com/zeluizr/vtex-io-mcp/blob/main/CLAUDE.md) del repositorio, que describe el alcance completo del proyecto, con lo que existe hoy en el código y en `data/`. Sirve para elegir en qué contribuir y para saber qué no esperar todavía del servidor. El estado se verificó el 16/09/2026 leyendo el código y llamando al servidor compilado por stdio.
 
 ## Resumen

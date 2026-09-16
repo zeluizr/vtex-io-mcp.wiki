@@ -1,5 +1,3 @@
-# Ramas y publicación
-
 Esta página describe cómo viaja un cambio desde una rama de trabajo hasta el paquete publicado en npm: el flujo de ramas `dev` → `qa` → `main`, lo que comprueba el CI en cada paso, cómo se publica una versión con un tag `v*` y el workflow `publish.yml`, y cómo se mantiene el `CHANGELOG.md`.
 
 ## Resumen

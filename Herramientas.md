@@ -1,5 +1,3 @@
-# Herramientas
-
 Esta página es el índice de las 9 herramientas (tools) MCP que expone `vtex-io-mcp`. Aquí encuentras qué hace cada una en una línea, en qué página está su referencia completa y el comportamiento que todas comparten: validación de entrada, formato de respuesta y manejo de errores.
 
 ## Índice

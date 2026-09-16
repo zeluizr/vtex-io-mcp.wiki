@@ -1,5 +1,3 @@
-# Resources
-
 Esta página describe los resources MCP que expone `vtex-io-mcp`: qué URIs existen, qué devuelve cada una, con qué `mimeType` y qué pasa cuando el identificador no existe. Sirve para quien quiere leer la base de conocimiento directamente desde el cliente MCP, sin pasar por las [herramientas](Herramientas).
 
 ## Qué es un resource y cuándo usarlo

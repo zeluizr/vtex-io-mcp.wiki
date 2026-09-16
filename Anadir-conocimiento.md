@@ -1,5 +1,3 @@
-# Añadir conocimiento
-
 Esta página explica cómo ampliar la base de conocimiento de `data/` con un block, un builder, un concepto o un curso: qué formato debe tener cada archivo, qué índice hay que actualizar, cómo lo carga [`src/knowledge/loader.ts`](https://github.com/zeluizr/vtex-io-mcp/blob/main/src/knowledge/loader.ts) y cuándo hace falta reiniciar el servidor. Para ver qué hay hoy en cada carpeta, consulta [Base de conocimiento](Base-de-conocimiento).
 
 ## Reglas comunes

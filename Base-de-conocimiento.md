@@ -1,5 +1,3 @@
-# Base de conocimiento
-
 Esta página describe la carpeta `data/`, la base de conocimiento que va dentro del paquete npm: qué contiene cada subcarpeta, el esquema de sus archivos, cuántos hay y qué parte del servidor los usa. Si lo que quieres es añadir contenido, la guía paso a paso está en [Añadir conocimiento](Anadir-conocimiento).
 
 ## Por qué el conocimiento va embarcado
