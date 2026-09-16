@@ -1,0 +1,1 @@
+Licencia [MIT](https://github.com/zeluizr/vtex-io-mcp/blob/main/LICENSE) · Paquete npm [vtex-io-mcp](https://www.npmjs.com/package/vtex-io-mcp) · Repositorio [zeluizr/vtex-io-mcp](https://github.com/zeluizr/vtex-io-mcp)
